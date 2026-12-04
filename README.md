@@ -5,7 +5,7 @@
 #define MAX 100
 #define EPS 0.000000001
 
-// Find highest exponent
+
 int degree(double p[]) {
     for (int i = MAX; i >= 0; i--) {
         if (fabs(p[i]) > EPS)
@@ -14,7 +14,7 @@ int degree(double p[]) {
     return -1;
 }
 
-// Remove very small values
+
 void clean(double p[]) {
     for (int i = 0; i <= MAX; i++) {
         if (fabs(p[i]) < EPS)
@@ -22,7 +22,7 @@ void clean(double p[]) {
     }
 }
 
-// Create polynomial
+
 void createPolynomial(double p[]) {
     int n, exp;
     double coeff;
